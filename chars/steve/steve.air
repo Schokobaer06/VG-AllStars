@@ -1,0 +1,6 @@
+; idle
+[Begin Action 0]
+-1,0, 0,0, 0
+Clsn2Default: 1
+  Clsn2[0] = -116, -421, 92, 144
+0,0, 0,0, -1

@@ -1,0 +1,41 @@
+
+; Player information
+[Info]
+name         = "Char name"   ; Name of character
+displayname  = "Empty char"  ; Name of character to display
+versiondate  = 1.0           ; Version date of character (MM,DD,YYYY or X.XX or extX.X.X)
+mugenversion = 1.0           ; Version of MUGENext character works on (X.XX or extX.X.X)
+author       = "Your name"   ; Character author name
+pal.defaults = 1,2,3,4,5,6   ; Default palettes in order of preference (up to 4, starts from 1)
+localcoord   = 1280,720       ; Local coordinate space (width, height)
+
+; Files for the player
+[Files]
+cmd      = steve.cmd          ; Command set
+cns      = steve.cns          ; Constants
+st       = steve.cns          ; States
+stcommon = common1.cns       ; Common states (from data or motif)
+sprite   = steve.sff          ; Sprite
+anim     = steve.air          ; Animation
+sound    = steve.snd          ; Sound
+ai       = steve.ai           ; AI hints data (not used)
+
+; Maps character selection buttons to palette numbers.
+[Palette Keymap]
+x  = 1 ;Press button X to select palette 1, etc.
+y  = 2
+z  = 3
+a  = 1
+b  = 2
+c  = 3
+x2 = 4 ;Hold Start and press button X for palette 7, etc.
+y2 = 5
+z2 = 6
+a2 = 4
+b2 = 5
+c2 = 6
+
+; Arcade mode
+[Arcade]
+;intro.storyboard = intro.def
+;ending.storyboard = ending.def
