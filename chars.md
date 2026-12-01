@@ -66,7 +66,7 @@
        domain effects (e.g., Terrarian's *Ankh Shield*);
   3. **`Domain Bypass`:**
      - Utility moves that temporarily ignore or freeze domain rules
-       (e.g., Creative Steve's `/tick freeze`);
+       (e.g., Herobrine's `/tick freeze`);
 
 - **`Burnout` (Cooldown State):**
   - Triggered when the domain `Timer` reaches `0`, when an activation whiffs
@@ -106,7 +106,7 @@
 
   - [`Base Steve`](#steve)
   
-  - [`Creative Mode Steve`](#creative-steve)
+  - [`Herobrine`](#herobrine)
 
 - **Intro:**
 
@@ -118,12 +118,16 @@ and then he will hit [this pose](https://i.redd.it/c497tsof6stc1.jpeg)
 
 - **Iron Barrage:**
 
+> Auto-Combo
+
 An Iron Golem will come out like a stand and hit the opponent with `2 punches`;
 then it will `kick` the opponent a bit in the `air`;
 then it will `kick` him to the `ground`;
 then it will `kick` him away;
 
 - **Diamond Sword Strike:**
+
+> Auto-Combo
 
 Steve will pull out a Diamond Sword and `strikes` the opponent `2 times`;
 then he will do a `barrage` of strikes;
@@ -193,13 +197,16 @@ Pulls out Health Potion and eats it;
 
 > *Domain Expansion: The Farlands*
 
+`Visuals`: FarLands
+
 `Effect`: ?  
 
 - **/gamemode creative**
 
 Pulls out a [`command block`](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMPIK_nkCjttIpPlWPg_7y6pnMf1gRECVBNNXoPs8bIW7vPp9l98CB6KU&s=10),
 holds it in the air and sets gamemode to [`creative`](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ47KHdh3757_RPzrvf7SpBSrp7kmi-KJmGFDUfjym2Yjx-uH7CHjMMebQ&s=10);
-changes state to [`creative steve`](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo5bLUqvA69T4LaHds25XRVRM5M740rDerqEoBfQW4aV9WIF4qD6Osq5-o&s=10);
+changes [state](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo5bLUqvA69T4LaHds25XRVRM5M740rDerqEoBfQW4aV9WIF4qD6Osq5-o&s=10)
+to [`herobrine`](#herobrine);
 
 ## The Terrarian
 
@@ -208,8 +215,4 @@ changes state to [`creative steve`](https://encrypted-tbn0.gstatic.com/images?q=
 - **Armor Switch:**
 Change wearing armor and moves/specials
 
-## Creative Steve
-
-### Details
-
-I dunno if this character should be herobrine or not
+## Herobrine
