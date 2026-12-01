@@ -35,7 +35,72 @@
 - **`D, U` (Super Jump):** Tap down, then immediately up
 - **State Conditions:** Grounded (`S`), Crouching (`C`), or Airborne (`A`)
 
----
+## Global Mechanics
+
+### `Domain Expansion`
+
+- **Activation & Startup:**
+  - Requires an opponent within range;
+  - Features a brief startup animation without `Armor`;
+  - Getting hit before the domain opens cancels the move without triggering `Burnout`;
+  - Opponent opening their own domain during startup will activate a `Clash`;
+
+- **Empty Activation:**
+  - If no opponent is within range, a small `Black Dome` appears around the user
+    for a few seconds and immediately triggers `Burnout`;
+
+- **Fullscreen Takeover:**
+  - Once opened, the domain replaces the entire stage background;
+  - Traps all active fighters inside;
+  - Applies aktive/passive `Buffs` / `Debuffs`;
+  - Unlocks domain-specific moves until the `Timer` expires;
+  - When the `Timer` hits `0`, it triggers `Burnout`, which automatically forces
+    the domain to close;
+
+- **Counterplay:**
+  1. **`Domain Clash`:**
+     - Opening a domain during the opponent's startup or while trapped inside
+       triggers a tug-of-war `Button-Mash Bar` in the center of the screen;
+     - Pushing the marker toward the opponent drains their domain `Timer` faster;
+     - The loser is inflicted with `Burnout`, causing their domain to shatter
+       (if opened late inside an active enemy domain, the marker starts disadvantaged
+       on the challenger's side);
+  2. **`Anti-Domain` Moves:**
+     - Character-specific defensive counters that grant temporary immunity to
+       domain effects (e.g., Terrarian's *Ankh Shield*);
+  3. **`Domain Bypass`:**
+     - Utility moves that temporarily ignore or freeze domain rules
+       (e.g., Creative Steve's `/tick freeze`);
+
+- **`Burnout` (Cooldown State):**
+  - Triggered when the domain `Timer` reaches `0`, when an activation whiffs
+    (`Empty Activation`), or when losing a `Clash`;
+  - Automatically closes any active domain owned by the user;
+  - Reduces `Meter` gain and inflicts `Self-Damage` if the player forces another
+    `Domain Expansion` while `Burnout` is active;
+
+  - **`Domain Clash` (Tug-of-War State):**
+  - Triggered when an opponent initiates their own `Domain Expansion` during the
+    user's startup animation or while already trapped inside an active domain;
+  - Spawns a `Button-Mash Bar` in the center of the screen where both players mash
+    a designated button to push the marker toward the opponent's side;
+  - If triggered during startup, the marker starts dead center; if triggered late
+    inside an already active enemy domain, the marker starts disadvantaged on the
+    challenger's side;
+  - While the `Clash` is active, all passive `Buffs` / `Debuffs` from both domains
+    cancel each other out, and both `Timers` drain faster simultaneously
+    (leaving the winner with reduced remaining domain time);
+  - Pushing the marker onto the opponent's side accelerates their `Timer` drain
+    even further;
+  - The first player whose `Timer` reaches `0` (or whose end of the bar is overwhelmed)
+    loses the `Clash` and is immediately inflicted with `Burnout`, shattering their
+    domain and leaving the winner in full control;
+
+### `Rush Clash` (`Barrage Clash`)
+
+- When two rapid-strike moves collide simultaneously, both fighters lock into a
+  close-up button-mash clash using the same `Tug-of-War Bar`; the winner deals
+  heavy knockback and bonus damage.
 
 ## Steve
 
@@ -107,8 +172,6 @@ stick, throwing them into the wall
 Pulls out a [`command block`](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMPIK_nkCjttIpPlWPg_7y6pnMf1gRECVBNNXoPs8bIW7vPp9l98CB6KU&s=10),
 holds it in the air and sets gamemode to [`creative`](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ47KHdh3757_RPzrvf7SpBSrp7kmi-KJmGFDUfjym2Yjx-uH7CHjMMebQ&s=10);
 changes state to [`creative steve`](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo5bLUqvA69T4LaHds25XRVRM5M740rDerqEoBfQW4aV9WIF4qD6Osq5-o&s=10);
-
----
 
 ## The Terrarian
 
