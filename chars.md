@@ -23,10 +23,14 @@
 
 ### Input Mechanics
 
-- **`+` (Simultaneous):** Press multiple buttons at once (e.g., `x+y`)
-- **`/` (Hold):** Hold a button or direction (e.g., `/z`)
-- **`~` (Release / Negative Edge):** Trigger on button release (e.g., `~z`)
-- **`~[Ticks]` (Charge):** Hold direction for X ticks, then tap opposite (e.g., `~60B, F + x`)
+- **`+` (Simultaneous):** Press multiple buttons at once
+(e.g., `x+y`)
+- **`/` (Hold):** Hold a button or direction
+(e.g., `/z`)
+- **`~` (Release / Negative Edge):** Trigger on button release
+(e.g., `~z`)
+- **`~[Ticks]` (Charge):** Hold direction for X ticks, then tap opposite
+(e.g., `~60B, F + x`)
 - **`F, F` / `B, B` (Double-Tap):** Forward dash / backdash
 - **`D, U` (Super Jump):** Tap down, then immediately up
 - **State Conditions:** Grounded (`S`), Crouching (`C`), or Airborne (`A`)
@@ -60,17 +64,35 @@ Pulls out a shield and sneaks
 
 ### Normals
 
+- **Iron Barrage:**
+
+An Iron Golem will come out like a stand and hit the opponent with a small
+barrage of punches
+
 ### Specials
 
-- **Potion Punch**
+- **Potion Punch:**
 
-Steve will drink a `strenth & Speed Potion` and tries to hit the opponent with `a punch`; if it connects he will throw a barrage of punches; then we will launch the opponent forward; then he will teleport behind the opponent, catch him lacking and hits him into the ground; opponent will bounce and then he will be kicked by leg and launched into the opposite wall
+Steve will drink a `strenth & Speed Potion` and tries to hit
+the opponent with `a punch`;
+if it connects he will throw 2 punches, move behind him and hit him with 1 punch,
+teleport again before him and hit 1 punch; repeat previous attack 2 times;
+then we will launch the opponent forward;
+then he will teleport behind the opponent, catch him lacking and hits him into
+the ground; opponent will bounce and then he will be kicked by leg and launched
+into the opposite wall
+
+- **Iron Rush:**
+
+An Iron Golem will come out like a stand and hit the opponent with a big
+barrage of punches; then he will be launched into the wall
 
 ### Counters
 
 - **Knockback Stick:**
 
-Upon getting hit during the taunt, steve will hit the opponent with a knockback stick, throwing them into the wall
+Upon getting hit during the taunt, steve will hit the opponent with a knockback
+stick, throwing them into the wall
 
 ### Ultimates
 
@@ -82,7 +104,9 @@ Upon getting hit during the taunt, steve will hit the opponent with a knockback 
 
 - **/gamemode creative**
 
-Pulls out a [`command block`](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMPIK_nkCjttIpPlWPg_7y6pnMf1gRECVBNNXoPs8bIW7vPp9l98CB6KU&s=10), holds it in the air and sets gamemode to [`creative`](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ47KHdh3757_RPzrvf7SpBSrp7kmi-KJmGFDUfjym2Yjx-uH7CHjMMebQ&s=10); changes state to [`creative steve`](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo5bLUqvA69T4LaHds25XRVRM5M740rDerqEoBfQW4aV9WIF4qD6Osq5-o&s=10);
+Pulls out a [`command block`](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMPIK_nkCjttIpPlWPg_7y6pnMf1gRECVBNNXoPs8bIW7vPp9l98CB6KU&s=10),
+holds it in the air and sets gamemode to [`creative`](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ47KHdh3757_RPzrvf7SpBSrp7kmi-KJmGFDUfjym2Yjx-uH7CHjMMebQ&s=10);
+changes state to [`creative steve`](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo5bLUqvA69T4LaHds25XRVRM5M740rDerqEoBfQW4aV9WIF4qD6Osq5-o&s=10);
 
 ---
 
