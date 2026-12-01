@@ -60,11 +60,7 @@
 - **Counterplay:**
   1. **`Domain Clash`:**
      - Opening a domain during the opponent's startup or while trapped inside
-       triggers a tug-of-war `Button-Mash Bar` in the center of the screen;
-     - Pushing the marker toward the opponent drains their domain `Timer` faster;
-     - The loser is inflicted with `Burnout`, causing their domain to shatter
-       (if opened late inside an active enemy domain, the marker starts disadvantaged
-       on the challenger's side);
+       triggers a `Domain Clash`
   2. **`Anti-Domain` Moves:**
      - Character-specific defensive counters that grant temporary immunity to
        domain effects (e.g., Terrarian's *Ankh Shield*);
@@ -108,9 +104,9 @@
 
 - **States:**
 
-  - `Steve`
+  - [`Base Steve`](#steve)
   
-  - `Creative Mode Steve`
+  - [`Creative Mode Steve`](#creative-steve)
 
 - **Intro:**
 
@@ -118,50 +114,82 @@ Nether portal spawns and steve walks through;
 he will acknowledge the opponent;
 and then he will hit [this pose](https://i.redd.it/c497tsof6stc1.jpeg)
 
-- **Revive:**
-
-When dying has a `50%` chance to use a `Totem of Undying` and revive fith `25%`;
-Only works one time
-
-- **Guarding:**
-
-Pulls out a shield and sneaks
-
 ### Normals
 
 - **Iron Barrage:**
 
-An Iron Golem will come out like a stand and hit the opponent with a small
-barrage of punches
+An Iron Golem will come out like a stand and hit the opponent with `2 punches`;
+then it will `kick` the opponent a bit in the `air`;
+then it will `kick` him to the `ground`;
+then it will `kick` him away;
+
+- **Diamond Sword Strike:**
+
+Steve will pull out a Diamond Sword and `strikes` the opponent `2 times`;
+then he will do a `barrage` of strikes;
+then he will `kick` him in the `air`;
+then he will `shot` a bunch `arrows` into him;
+then he will `teleport` up and `slamms` him down with a mace
 
 ### Specials
+
+- **Spear Strike:**
+
+> Air attack
+
+Steve will `fly` forward with elytra and diamond spear equipped on high speed;
+If he `strikes` the the opponent he will continue flying forward and `impale`
+the opponent on the wall;
 
 - **Potion Punch:**
 
 Steve will drink a `strenth & Speed Potion` and tries to hit
 the opponent with `a punch`;
-if it connects he will throw 2 punches, move behind him and hit him with 1 punch,
-teleport again before him and hit 1 punch; repeat previous attack 2 times;
-then we will launch the opponent forward;
-then he will teleport behind the opponent, catch him lacking and hits him into
-the ground; opponent will bounce and then he will be kicked by leg and launched
-into the opposite wall
+if it connects he will throw `2 punches`, move behind him and hit him with `1 punch`,
+`teleport` again before him and hit `1 punch`; `repeat` previous attack `2 times`;
+then we will `launch` the opponent forward;
+then he will `teleport` behind the opponent, `catch` him and hits him into the ground;
+opponent will bounce and then he will be `kicked` by leg and `launched`into the
+opposite wall
 
-- **Iron Rush:**
+- **[Iron Rush](#rush-clash-barrage-clash):**
 
-An Iron Golem will come out like a stand and hit the opponent with a big
-barrage of punches; then he will be launched into the wall
+An Iron Golem will come out like a stand and hit the opponent with a
+`rush attack`;
+then he will be `launched` into the wall
 
-### Counters
+- **Teleport**
 
-- **Knockback Stick:**
+`Teleports` forward / backward by throwing an `ender pearl`
 
-Upon getting hit during the taunt, steve will hit the opponent with a knockback
-stick, throwing them into the wall
+### Defensive
+
+- **Wind Chrage Counter:**
+
+Upon getting hit during the `taunt`, steve will hit the opponent with a `wind charge`,
+causing a small explosion and
+`throwing` them into the wall
+
+- **Guarding:**
+
+Pulls out a `shield` and `sneaks`
+
+- **Revive:**
+
+When dying has a `50%` chance to use a `Totem of Undying` and revive & regenerate;
+Only works one time
+
+- **Heal:**
+
+Pulls out Health Potion and eats it;
+
+- **Domain Counter:**
+
+?
 
 ### Ultimates
 
-- **Domain Expansion:**
+- **[Domain Expansion](#domain-expansion):**
 
 > *Domain Expansion: The Farlands*
 
@@ -179,3 +207,9 @@ changes state to [`creative steve`](https://encrypted-tbn0.gstatic.com/images?q=
 
 - **Armor Switch:**
 Change wearing armor and moves/specials
+
+## Creative Steve
+
+### Details
+
+I dunno if this character should be herobrine or not
